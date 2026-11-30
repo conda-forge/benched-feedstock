@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.5.1"
+  version: "0.6.0"
 
 package:
   name: benched
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/b/benched/benched-${{ version }}.tar.gz
-  sha256: 6627837d332a1b0fb4ca70e87a1b9119716ad9bdd3eec616446333eb0d831aa4
+  sha256: 633355b9043d980eb0aa6f1cba1c7e1de8ed4497fa86767afac0d8593c05002a
 
 build:
   number: 0
@@ -33,8 +33,7 @@ requirements:
     - pluggy >=1.5,<2
     - psutil >=5.9
     - pytest >=8.1
-    # Keep <5.3 until conda-forge provides py-cpuinfo2 >=10.1.
-    - pytest-benchmark >=5.2,<5.3
+    - pytest-benchmark >=5.2,<6
     - python >=${{ python_min }}
 
 tests:
