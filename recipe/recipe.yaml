@@ -33,8 +33,7 @@ requirements:
     - pluggy >=1.5,<2
     - psutil >=5.9
     - pytest >=8.1
-    # Keep <5.3 until conda-forge provides py-cpuinfo2 >=10.1.
-    - pytest-benchmark >=5.2,<5.3
+    - pytest-benchmark >=5.2,<6
     - python >=${{ python_min }}
 
 tests:
