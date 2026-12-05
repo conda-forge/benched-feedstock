@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.7.0"
+  version: "0.7.1"
 
 package:
   name: benched
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/b/benched/benched-${{ version }}.tar.gz
-  sha256: cb583d2c7bdff6beddefd009178d35d1ddd23e4e69c8221e59df4bf52c655fdd
+  sha256: 2ec0790cd135d50a7ee16c3178c6b265edebe18a74ebf19fa3e74d8dc0ff263a
 
 build:
   number: 0
